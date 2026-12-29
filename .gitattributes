@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.js -text
+*.cmd text eol=crlf
+*.raw binary
+*.gif binary
+*.png binary
