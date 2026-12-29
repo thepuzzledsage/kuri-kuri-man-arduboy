@@ -4,7 +4,7 @@
 
 **The mountain shook. He rolled over. Then it shook again.**
 
-**[Download the browser game](https://github.com/thepuzzledsage/kuri-kuri-man-arduboy/releases/download/v1.0.0/Kuri-Kuri-Man.html)** · **[Download Kuri-Kuri-Man.hex](https://github.com/thepuzzledsage/kuri-kuri-man-arduboy/releases/download/v1.0.0/Kuri-Kuri-Man.hex)** · [Version 1.0.0, sources and checksums](https://github.com/thepuzzledsage/kuri-kuri-man-arduboy/releases/tag/v1.0.0)
+**[Play in your browser](https://thepuzzledsage.itch.io/kuri-kuri-man)** · [Watch the trailer](https://youtu.be/V3jsnoDajws) · **[Download Kuri-Kuri-Man.hex](https://github.com/thepuzzledsage/kuri-kuri-man-arduboy/releases/download/v1.0.0/Kuri-Kuri-Man.hex)** · [Version 1.0.0, sources and checksums](https://github.com/thepuzzledsage/kuri-kuri-man-arduboy/releases/tag/v1.0.0)
 
 ![Kuri-Kuri Man in flight](docs/media/flight.gif)
 
@@ -31,7 +31,7 @@ Press **A** to wake up. The heart shows how many hits you have in reserve. At ze
 | A at the final score | Release and press again to retry |
 | Hold Up + Down for three seconds | Return to the FX menu |
 
-For offline play, download the HTML file and open it in a browser. Use the arrow keys and A and B, or the on-screen buttons.
+For offline play, [download the HTML file](https://github.com/thepuzzledsage/kuri-kuri-man-arduboy/releases/download/v1.0.0/Kuri-Kuri-Man.html) and open it in a browser. Use the arrow keys and A and B, or the on-screen buttons.
 
 ## Build and play on Windows
 
